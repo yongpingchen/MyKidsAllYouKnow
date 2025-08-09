@@ -1,0 +1,85 @@
+/* 通用样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* 响应式容器 */
+.container {
+  width: 90%;
+  max-width: 600px;
+  background-color: white;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.input-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#userInput {
+  width: 80%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+
+#submitButton {
+  background-color: #4CAF50;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#submitButton img {
+  width: 24px;
+  height: 24px;
+}
+
+/* 显示答案区域 */
+.output-container {
+  margin-top: 30px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  display: none;
+  transition: opacity 0.3s ease;
+}
+
+/* 响应式设计 */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.25rem;
+  }
+
+  #userInput {
+    width: 70%;
+  }
+
+  .output-container {
+    font-size: 1.5rem;
+  }
+}
