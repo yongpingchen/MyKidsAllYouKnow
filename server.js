@@ -4,7 +4,7 @@ const path = require('path'); // 引入 path 模块，方便处理文件路径
 const cors = require('cors');  // 引入 CORS 中间件
 
 const app = express();
-const port = 3000;
+const port = process.env.PORT || 3000;
 
 // 初始化 OpenAI 客户端
 const openai = new OpenAI({
