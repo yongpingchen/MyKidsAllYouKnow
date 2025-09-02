@@ -8,7 +8,7 @@ const port = process.env.PORT || 3000;
 
 // 初始化 OpenAI 客户端
 const openai = new OpenAI({
-  apiKey: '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',  // 替换为你的 OpenAI API 密钥
+  apiKey: 'your-key',  // 替换为你的 OpenAI API 密钥
 });
 
 // 启用 CORS，允许所有来源访问
