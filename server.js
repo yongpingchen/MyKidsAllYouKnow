@@ -5,10 +5,11 @@ const cors = require('cors');  // 引入 CORS 中间件
 
 const app = express();
 const port = process.env.PORT || 3000;
+const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 
 // 初始化 OpenAI 客户端
 const openai = new OpenAI({
-  apiKey: 'your-key',  // 替换为你的 OpenAI API 密钥
+  apiKey: OPENAI_API_KEY, 
 });
 
 // 启用 CORS，允许所有来源访问
